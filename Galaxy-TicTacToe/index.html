@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galaxy Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+
+  <!-- Start screen for music autoplay -->
+  <div id="start-screen">
+    <h2>🌌 Galaxy Tic Tac Toe 🌌</h2>
+    <button id="start-btn">Start Game</button>
+  </div>
+
+  <div class="galaxy-bg"></div>
+  <div class="game-container">
+    <h1>🌌 Galaxy Tic Tac Toe 🌌</h1>
+    <div id="scoreboard">
+      <span>X: <span id="scoreX">0</span></span>
+      <span>O: <span id="scoreO">0</span></span>
+    </div>
+    <div id="board" class="board"></div>
+    <button id="restart">Restart Game</button>
+  </div>
+
+  <button id="sound-toggle" class="sound-toggle">🔊</button>
+
+  <audio id="bg-music" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2023/05/15/audio_bfb25d1a9b.mp3?filename=futuristic-space-ambient-147638.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
